@@ -1,0 +1,10 @@
+# User-uploaded product images
+/uploads/products/*
+!/uploads/products/.gitkeep
+!/uploads/products/.htaccess
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
